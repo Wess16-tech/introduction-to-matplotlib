@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 students = ["Rahul", "Karan", "Wasim", "Ramesh", "Ajay", "Sartaj", "Priya"]
-students_marks = [35,50,20,45,25,40,25,40]
+students_marks = [35,50,20,45,25,40,25]
 
 marks_perc = []
 
